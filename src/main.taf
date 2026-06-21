@@ -1,0 +1,2 @@
+<taf-app:container:ghcr.io/taffish/mlst:2.35.0-r1>
+mlst ::*ARGV*::
